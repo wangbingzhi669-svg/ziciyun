@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="1540" viewBox="0 0 1580 1540">
+  <defs>
+    <style>
+      .bg{fill:#f6f6f4}
+      .phone{fill:#fff;stroke:#222;stroke-width:3}
+      .bar{fill:#e8e8e8}
+      .block{fill:#dcdcdc;stroke:#999;stroke-width:1.5}
+      .soft{fill:#eeeeee;stroke:#b6b6b6;stroke-width:1}
+      .line{stroke:#777;stroke-width:2;stroke-linecap:round}
+      .dash{stroke:#999;stroke-width:2;stroke-dasharray:8 8;fill:none}
+      .txt{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;fill:#222;font-size:18px}
+      .small{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;fill:#555;font-size:13px}
+      .title{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;fill:#111;font-size:28px;font-weight:700}
+      .screen-title{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;fill:#111;font-size:20px;font-weight:700}
+      .navtxt{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;fill:#333;font-size:12px}
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#777"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1580" height="1540"/>
+  <text x="60" y="58" class="title">“淄瓷韵”非遗知识导览 APP · 低保真线框图</text>
+  <text x="60" y="88" class="small">流程：手机桌面点击 APP 图标 → 登录 → 进入主界面；底部导航覆盖：首页 / 陶瓷文化 / 匠人技艺 / 发现 / 我的；卡片点击进入详情页。</text>
+
+  <!-- Desktop -->
+  <g transform="translate(60,130)">
+    <text x="0" y="-18" class="screen-title">01 手机桌面</text>
+    <rect class="phone" x="0" y="0" width="300" height="600" rx="34"/>
+    <rect class="bar" x="24" y="28" width="252" height="20" rx="10"/>
+    <rect class="block" x="28" y="74" width="120" height="98" rx="18"/>
+    <text x="44" y="112" class="txt">天气</text>
+    <text x="44" y="140" class="small">淄博 · 晴</text>
+    <text x="28" y="214" class="txt">上午好</text>
+    <rect class="soft" x="28" y="246" width="54" height="54" rx="14"/>
+    <text x="30" y="318" class="navtxt">淄瓷韵</text>
+    <rect class="soft" x="100" y="246" width="54" height="54" rx="14"/>
+    <text x="112" y="318" class="navtxt">日历</text>
+    <rect class="soft" x="172" y="246" width="54" height="54" rx="14"/>
+    <text x="184" y="318" class="navtxt">地图</text>
+    <rect class="soft" x="28" y="390" width="244" height="34" rx="17"/>
+    <text x="62" y="413" class="small">点击“淄瓷韵”开启非遗之旅</text>
+    <rect class="block" x="24" y="502" width="252" height="64" rx="24"/>
+    <circle class="soft" cx="72" cy="534" r="22"/>
+    <circle class="soft" cx="124" cy="534" r="22"/>
+    <circle class="soft" cx="176" cy="534" r="22"/>
+    <circle class="soft" cx="228" cy="534" r="22"/>
+  </g>
+
+  <!-- Login -->
+  <g transform="translate(425,130)">
+    <text x="0" y="-18" class="screen-title">02 登录页</text>
+    <rect class="phone" x="0" y="0" width="300" height="600" rx="34"/>
+    <rect class="bar" x="24" y="28" width="252" height="20" rx="10"/>
+    <circle class="soft" cx="45" cy="82" r="18"/>
+    <rect class="block" x="180" y="86" width="92" height="92" rx="22"/>
+    <text x="28" y="210" class="small">千年窑火，一脉淄韵</text>
+    <text x="28" y="250" class="title" style="font-size:30px">欢迎来到</text>
+    <text x="28" y="286" class="title" style="font-size:30px">淄瓷韵</text>
+    <line class="line" x1="28" y1="352" x2="270" y2="352"/>
+    <text x="30" y="338" class="small">手机号</text>
+    <line class="line" x1="28" y1="420" x2="270" y2="420"/>
+    <text x="30" y="406" class="small">验证码</text>
+    <rect class="block" x="28" y="456" width="244" height="46" rx="14"/>
+    <text x="104" y="486" class="txt">登录 / 注册</text>
+    <text x="54" y="536" class="small">用户协议 / 隐私政策</text>
+  </g>
+
+  <!-- Home -->
+  <g transform="translate(790,130)">
+    <text x="0" y="-18" class="screen-title">03 首页</text>
+    <rect class="phone" x="0" y="0" width="300" height="600" rx="34"/>
+    <rect class="bar" x="24" y="28" width="252" height="20" rx="10"/>
+    <text x="24" y="80" class="small">一城窑火 · 千年瓷韵</text>
+    <text x="24" y="112" class="screen-title">淄瓷韵</text>
+    <circle class="soft" cx="246" cy="92" r="18"/>
+    <rect class="block" x="24" y="136" width="252" height="116" rx="18"/>
+    <text x="42" y="176" class="txt">探寻千年陶瓷之美</text>
+    <text x="42" y="204" class="small">非遗特展 / 轮播 Banner</text>
+    <rect class="soft" x="24" y="266" width="252" height="66" rx="14"/>
+    <text x="38" y="304" class="small">快捷入口：扫一扫 / 科普 / 匠人 / 体验 / 展馆</text>
+    <text x="24" y="364" class="txt">非遗头条</text>
+    <rect class="soft" x="24" y="382" width="252" height="72" rx="12"/>
+    <text x="38" y="412" class="small">“中国白”刻瓷资讯</text>
+    <rect class="soft" x="24" y="480" width="74" height="58" rx="10"/>
+    <rect class="soft" x="112" y="480" width="74" height="58" rx="10"/>
+    <rect class="soft" x="200" y="480" width="74" height="58" rx="10"/>
+    <rect class="bar" x="0" y="532" width="300" height="68"/>
+    <text x="28" y="574" class="navtxt">首页  文化  匠艺  发现  我的</text>
+  </g>
+
+  <!-- Culture -->
+  <g transform="translate(1155,130)">
+    <text x="0" y="-18" class="screen-title">04 陶瓷文化</text>
+    <rect class="phone" x="0" y="0" width="300" height="600" rx="34"/>
+    <rect class="bar" x="24" y="28" width="252" height="20" rx="10"/>
+    <text x="24" y="78" class="small">千年窑火 · 一脉相承</text>
+    <text x="24" y="108" class="screen-title">陶瓷文化</text>
+    <rect class="block" x="24" y="130" width="252" height="118" rx="18"/>
+    <text x="42" y="176" class="txt">文化 Hero</text>
+    <rect class="soft" x="24" y="268" width="252" height="46" rx="10"/>
+    <text x="40" y="296" class="small">01 陶瓷溯源</text>
+    <rect class="soft" x="24" y="322" width="252" height="46" rx="10"/>
+    <text x="40" y="350" class="small">02 非遗品类图鉴</text>
+    <rect class="soft" x="24" y="376" width="252" height="46" rx="10"/>
+    <text x="40" y="404" class="small">03 古窑遗址</text>
+    <text x="24" y="460" class="txt">馆藏精选</text>
+    <rect class="soft" x="24" y="478" width="118" height="70" rx="10"/>
+    <rect class="soft" x="158" y="478" width="118" height="70" rx="10"/>
+    <rect class="bar" x="0" y="532" width="300" height="68"/>
+  </g>
+
+  <!-- Craft -->
+  <g transform="translate(60,825)">
+    <text x="0" y="-18" class="screen-title">05 匠人技艺</text>
+    <rect class="phone" x="0" y="0" width="300" height="600" rx="34"/>
+    <rect class="bar" x="24" y="28" width="252" height="20" rx="10"/>
+    <text x="24" y="78" class="small">匠心传承 · 釉色千年</text>
+    <text x="24" y="108" class="screen-title">匠人技艺</text>
+    <rect class="block" x="24" y="130" width="252" height="118" rx="18"/>
+    <text x="42" y="176" class="txt">器物 / 工艺 Hero</text>
+    <rect class="soft" x="24" y="266" width="252" height="50" rx="12"/>
+    <text x="42" y="296" class="small">非遗传承人</text>
+    <rect class="soft" x="24" y="324" width="252" height="50" rx="12"/>
+    <text x="42" y="354" class="small">传统制瓷技艺</text>
+    <rect class="soft" x="24" y="382" width="252" height="50" rx="12"/>
+    <text x="42" y="412" class="small">公益课堂 / 大师作品集</text>
+    <text x="24" y="466" class="txt">技艺展示</text>
+    <rect class="soft" x="24" y="486" width="118" height="62" rx="10"/>
+    <rect class="soft" x="158" y="486" width="118" height="62" rx="10"/>
+    <rect class="bar" x="0" y="532" width="300" height="68"/>
+  </g>
+
+  <!-- Discover -->
+  <g transform="translate(425,825)">
+    <text x="0" y="-18" class="screen-title">06 发现</text>
+    <rect class="phone" x="0" y="0" width="300" height="600" rx="34"/>
+    <rect class="bar" x="24" y="28" width="252" height="20" rx="10"/>
+    <text x="24" y="78" class="small">去遇见 · 去体验 · 去创造</text>
+    <text x="24" y="108" class="screen-title">发现</text>
+    <rect class="block" x="24" y="130" width="252" height="118" rx="18"/>
+    <text x="42" y="176" class="txt">活动 / 体验 Hero</text>
+    <rect class="soft" x="24" y="268" width="252" height="46" rx="10"/>
+    <text x="40" y="296" class="small">非遗活动</text>
+    <rect class="soft" x="24" y="322" width="252" height="46" rx="10"/>
+    <text x="40" y="350" class="small">线下体验</text>
+    <rect class="soft" x="24" y="376" width="252" height="46" rx="10"/>
+    <text x="40" y="404" class="small">文创商城 / 社群圈子</text>
+    <rect class="block" x="24" y="452" width="252" height="48" rx="14"/>
+    <text x="56" y="482" class="small">活动报名 / 路线规划 CTA</text>
+    <rect class="bar" x="0" y="532" width="300" height="68"/>
+  </g>
+
+  <!-- Mine -->
+  <g transform="translate(790,825)">
+    <text x="0" y="-18" class="screen-title">07 我的</text>
+    <rect class="phone" x="0" y="0" width="300" height="600" rx="34"/>
+    <rect class="bar" x="24" y="28" width="252" height="20" rx="10"/>
+    <circle class="block" cx="62" cy="112" r="34"/>
+    <text x="112" y="104" class="txt">淄博匠人</text>
+    <text x="112" y="132" class="small">匠人认证 / ID</text>
+    <rect class="soft" x="24" y="172" width="252" height="54" rx="12"/>
+    <text x="42" y="204" class="small">关注 / 粉丝 / 收藏 / 浏览</text>
+    <text x="24" y="270" class="txt">我的订单</text>
+    <rect class="soft" x="24" y="288" width="252" height="64" rx="12"/>
+    <text x="42" y="326" class="small">待付款 / 待发货 / 待收货 / 待评价</text>
+    <text x="24" y="392" class="txt">我的服务</text>
+    <rect class="soft" x="24" y="410" width="252" height="92" rx="12"/>
+    <text x="42" y="450" class="small">客服 / 收藏地址 / 优惠券 / 活动 / 设置</text>
+    <rect class="bar" x="0" y="532" width="300" height="68"/>
+  </g>
+
+  <!-- Detail -->
+  <g transform="translate(1155,825)">
+    <text x="0" y="-18" class="screen-title">08 详情页</text>
+    <rect class="phone" x="0" y="0" width="300" height="600" rx="34"/>
+    <rect class="bar" x="24" y="28" width="252" height="20" rx="10"/>
+    <circle class="soft" cx="45" cy="78" r="18"/>
+    <text x="102" y="84" class="screen-title" style="font-size:16px">内容标题</text>
+    <circle class="soft" cx="255" cy="78" r="18"/>
+    <rect class="block" x="0" y="112" width="300" height="170"/>
+    <text x="84" y="200" class="txt">主题封面图</text>
+    <text x="24" y="330" class="small">文化解读 · 8 分钟阅读</text>
+    <text x="24" y="368" class="screen-title">标题：拉坯 / 馆藏 / 活动...</text>
+    <line class="line" x1="24" y1="404" x2="270" y2="404"/>
+    <line class="line" x1="24" y1="430" x2="250" y2="430"/>
+    <line class="line" x1="24" y1="456" x2="270" y2="456"/>
+    <rect class="soft" x="24" y="486" width="252" height="54" rx="12"/>
+    <text x="54" y="520" class="small">预约体验 / 收藏内容</text>
+  </g>
+
+  <!-- Flow arrows -->
+  <path class="dash" marker-end="url(#arrow)" d="M360 430 C385 430,395 430,420 430"/>
+  <path class="dash" marker-end="url(#arrow)" d="M725 430 C750 430,760 430,785 430"/>
+  <path class="dash" marker-end="url(#arrow)" d="M1090 430 C1120 430,1125 430,1150 430"/>
+  <path class="dash" marker-end="url(#arrow)" d="M940 730 C940 760,210 760,210 820"/>
+  <path class="dash" marker-end="url(#arrow)" d="M360 1125 C385 1125,395 1125,420 1125"/>
+  <path class="dash" marker-end="url(#arrow)" d="M725 1125 C750 1125,760 1125,785 1125"/>
+  <path class="dash" marker-end="url(#arrow)" d="M1090 1125 C1120 1125,1125 1125,1150 1125"/>
+</svg>
